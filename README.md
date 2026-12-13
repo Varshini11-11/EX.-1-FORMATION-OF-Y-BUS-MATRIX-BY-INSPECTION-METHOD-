@@ -76,7 +76,7 @@ end
 ybus
 ```
 # OUTPUT:
-<img width="1920" height="1140" alt="{FE5FC3E6-C5A0-4630-AE52-119C7C56B7D1}" src="https://github.com/user-attachments/assets/504bc58c-1718-48e9-a1a5-53b04bb6f1a3" />
+<img width="1140" height="902" alt="{190FDC07-AD50-4AA8-8937-06110B22F508}" src="https://github.com/user-attachments/assets/4683e145-6e63-428a-b4df-9f5477d0b838" />
 
 # RESULT:
 Thus,To develop a program to obtain bus admittance matrix for the given power system network by inspection method is done in matlab successfully and the output is obtained
